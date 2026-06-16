@@ -1,87 +1,154 @@
-## Data Analytics Project: End-to-End Business Intelligence## Overview
-This project delivers an end-to-end data analytics solution to optimize business decision-making. It transforms raw data into actionable insights using SQL for data engineering and Power BI for visual storytelling.
-## Dataset
+# 🚲 Bike Sharing Service Analysis
 
-* Source: Business Operations Records (CSV format).
-* Size: [Insert rows, e.g., 50,000 rows, 15 columns].
-* Features: Contains transaction details, customer demographics, and sales metrics.
+## 📌 Overview
 
-## Tools Used
+This project focuses on analyzing bike-sharing service data using SQL and Power BI to uncover customer usage patterns, operational trends, and business insights. The workflow covers the complete analytics process, from data loading and cleaning to dashboard development and reporting.
 
-* Database: MySQL Workbench
-* Business Intelligence: Power BI Desktop
-* Presentation: Gamma AI (Presentation Generation)
-* Documentation: Microsoft Word / Markdown
+The goal is to transform raw data into actionable insights that can help improve decision-making, optimize resource allocation, and enhance customer experience.
 
-## Project Steps## 1. Data Loading & Database Setup
+---
 
-* Created a relational database schema in MySQL.
-* Imported raw CSV data into MySQL tables using the Import Wizard.
-* Defined primary keys, foreign keys, and proper data types.
+## 📊 Dataset
 
-## 2. Exploratory Data Analysis (EDA)
+* **Dataset Type:** Bike Sharing Service Data
+* **Records:** 50,000+ rows
+* **Contents:** Customer information, trip details, bike usage metrics, timestamps, and operational data.
 
-* Ran SQL queries to identify data distributions and missing values.
-* Analyzed minimum, maximum, and average values across metrics.
-* Checked for outliers and structural anomalies in the dataset.
+---
 
-## 3. Data Cleaning & Transformation
+## 🛠️ Tools & Technologies
 
-* Handled NULL values using COALESCE and conditional logic.
-* Removed duplicate records using ROW_NUMBER() window functions.
-* Standardized date formats and text casing for consistency.
+* **MySQL** – Data storage, cleaning, and analysis
+* **SQL** – Data exploration, transformation, and querying
+* **Power BI** – Interactive dashboard creation and visualization
+* **Gamma** – Presentation (PPT) creation
+* **Microsoft Excel / CSV** – Data source format
 
-## 4. Data Analysis (SQL Queries)
+---
 
-* Wrote complex queries utilizing JOINs, GROUP BY, and HAVING clauses.
-* Implemented Common Table Expressions (CTEs) for multi-level aggregations.
-* Created database views to store optimized queries for Power BI consumption.
+## 🔄 Project Workflow
 
-## 5. Power BI Dashboard Development
+### 1. Data Loading
 
-* Connected Power BI to the MySQL database.
-* Built a star-schema data model in Power BI.
-* Developed custom business metrics using DAX formulas.
-* Designed an interactive, multi-page executive dashboard.
+* Imported raw dataset into MySQL database.
+* Created tables and verified data integrity.
 
-## 6. Reporting & Presentation
+### 2. Exploratory Data Analysis (EDA)
 
-* Compiled visual insights into a structured PDF/Word report.
-* Exported key data findings to Gamma AI to generate a professional stakeholder presentation.
+* Analyzed customer behavior and usage patterns.
+* Identified trends, peak usage periods, and key metrics.
+* Examined distributions, frequencies, and relationships within the data.
 
-## Dashboard Visualization
-The interactive Power BI dashboard consists of the following views:
+### 3. Data Cleaning
 
-* Executive Summary: High-level KPIs showing total revenue, profit margins, and sales growth.
-* Customer Insights: Cohort analysis, retention rates, and demographic breakdowns.
-* Performance Trends: Time-series analysis highlighting seasonal patterns.
+* Removed duplicate records.
+* Handled missing or inconsistent values.
+* Standardized data formats and corrected data quality issues.
 
-## Key Results & Insights
+### 4. SQL Analysis
 
-* Revenue Drivers: Identified top 20% of products driving 80% of total revenue.
-* Efficiency Gains: Flagged underperforming regional sectors, saving 5% in operational costs.
-* Customer Behavior: Discovered a 15% spike in sales during Q3 driven by weekend promotions.
+* Wrote SQL queries to answer business questions.
+* Performed aggregations, joins, filtering, and trend analysis.
+* Generated insights related to customer activity and operational performance.
 
-## How to Run This Project## Prerequisites
+### 5. Dashboard Development
 
-* Install MySQL Server and MySQL Workbench.
-* Install Power BI Desktop.
+* Connected cleaned data to Power BI.
+* Designed interactive dashboards and KPIs.
+* Created visualizations to communicate key findings effectively.
 
-## Execution Steps
+### 6. Reporting & Presentation
 
-   1. Clone this repository to your local machine.
-   2. Open MySQL Workbench and execute the scripts in /sql/init_database.sql.
-   3. Run the cleaning script in /sql/data_cleaning.sql to prepare the tables.
-   4. Open the Power BI template file /dashboard/project_dashboard.pbit.
-   5. Update the Power BI data source settings to credentials of your local MySQL server.
-   6. Click Refresh in Power BI to populate the visuals.
-   7. Access the presentation link in the /presentation folder to view the Gamma PPT.
+* Documented findings in a structured report.
+* Created a professional presentation using Gamma to summarize insights and recommendations.
 
-------------------------------
-To help customize this template for recruiters, tell me:
+---
 
-* What is the specific industry or topic of your dataset (e.g., e-commerce sales, healthcare, HR analytics)?
-* What specific KPIs or metrics did you calculate in your SQL queries?
+## 📈 Dashboard Highlights
 
-I can then replace the placeholder text with your exact project details.
+The Power BI dashboard includes:
 
+* Customer Usage Analysis
+* Peak Demand Periods
+* Trip and Ride Trends
+* Operational Performance Metrics
+* Key Performance Indicators (KPIs)
+* Interactive Filters and Drill-Down Analysis
+
+---
+
+## 🎯 Key Results
+
+Some of the insights generated from the analysis include:
+
+* Identification of peak bike usage periods.
+* Customer behavior and ride pattern analysis.
+* Operational trends affecting bike availability.
+* Data-driven recommendations for improving service efficiency.
+* Insights to support business and resource allocation decisions.
+
+---
+
+## 📂 Project Structure
+
+```text
+Bike-Sharing-Analysis/
+│
+├── Dataset/
+├── SQL Scripts/
+│   ├── Data_Loading.sql
+│   ├── Data_Cleaning.sql
+│   └── Analysis_Queries.sql
+│
+├── PowerBI Dashboard/
+├── Reports/
+├── Presentation/
+├── Images/
+└── README.md
+```
+
+---
+
+## ▶️ How to Run
+
+### Step 1: Import Dataset
+
+* Load the dataset into MySQL.
+
+### Step 2: Execute SQL Scripts
+
+* Run data loading scripts.
+* Perform data cleaning.
+* Execute analysis queries.
+
+### Step 3: Open Power BI Dashboard
+
+* Connect Power BI to the cleaned dataset.
+* Refresh the data model if required.
+
+### Step 4: Review Insights
+
+* Explore dashboard visualizations.
+* Read the project report.
+* View the Gamma presentation for a summary of findings.
+
+---
+
+## 📚 Skills Demonstrated
+
+* SQL Querying
+* Data Cleaning
+* Exploratory Data Analysis (EDA)
+* Database Management
+* Data Visualization
+* Dashboard Development
+* Business Intelligence
+* Reporting & Presentation
+
+---
+
+## 👤 Author
+
+**[SIDDHARTH SONAL]**
+
+Data Analytics Project showcasing end-to-end analytics workflow using SQL, MySQL, and Power BI.
